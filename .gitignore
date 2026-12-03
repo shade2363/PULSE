@@ -1,0 +1,30 @@
+# --- Never commit: Sony firmware used only for reference ---
+*.pup
+*.PUP
+
+# --- Browser profile created by the Edge app window (cookies, caches, extensions) ---
+dashboard/profile/
+
+# --- Per-machine state written at runtime (your games, layout, settings, backups) ---
+dashboard/config.json
+dashboard/dock.json
+dashboard/gameroots.json
+dashboard/hidden.json
+dashboard/layout.json
+dashboard/modes.json
+dashboard/shell.json
+dashboard/theme-backup.json
+dashboard/*.log
+
+# --- Build output (the installer is published as a GitHub Release asset instead) ---
+installer/out/
+installer/*.exe
+installer/*.disabled
+iso-build/
+*.iso
+
+# --- Misc ---
+node_modules/
+*.tmp
+Thumbs.db
+.DS_Store
